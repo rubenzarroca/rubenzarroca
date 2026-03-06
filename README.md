@@ -2,7 +2,7 @@
 
 Finance guy who got tired of waiting for engineering. Now I build my own stack.
 
-I'm CFO at [eVoost](https://evoost.com), a proptech startup scaling across Europe, MENA, and USA. My day job is keeping the company alive (cash, ops, investor reporting). But somewhere along the way I realized that off-the-shelf tools never quite fit the way an early-stage startup actually works, so I started building custom ones myself.
+I'm CFO at [eVoost AI](https://evoost.com), a proptech startup scaling across Europe, MENA, and USA. My day job is keeping the company alive (cash, ops, investor reporting). But somewhere along the way I realized that off-the-shelf tools never quite fit the way an early-stage startup actually works, so I started building custom ones myself.
 
 Everything I ship is AI-assisted, mostly with Claude Code. For years, solid generalists who understood the what, the why, and the who were stuck behind the how. That barrier is gone now. I'm still early in this journey and logging flight hours every day, but the direction is clear: the people closest to the problem are now the ones who can solve it directly.
 
